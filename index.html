@@ -1138,7 +1138,7 @@
             <div class="rb-value" id="purchaseVal">₹4.78</div>
           </div>
           <div class="result-box">
-            <div class="rb-label">Sale Price (+30%)</div>
+            <div class="rb-label">Sale Price (+40%)</div>
             <div class="rb-value sale-val" id="saleVal">₹5.98</div>
           </div>
         </div>
@@ -1302,7 +1302,7 @@
         box: cBox(S.box, qty)
       };
       const total = Object.values(costs).reduce((a, b) => a + b, 0) + 50;
-      return { total, per: total / qty, sale: (total / qty) * 1.30 };
+      return { total, per: total / qty, sale: (total / qty) * 1.40 };
     }
 
     const CMP_QTYS = [100, 200, 500, 1000, 2000, 5000];
@@ -1356,7 +1356,7 @@
 
       const total = Object.values(costs).reduce((a, b) => a + b, 0) + 50;
       const purchase = total / qty;
-      const sale = Math.round(purchase * 1.30 * 100) / 100;
+      const sale = Math.round(purchase * 1.40 * 100) / 100;
       const saleWithGST = sale * qty * 1.18;
 
       document.getElementById('resultTotal').textContent = fmt(saleWithGST);
